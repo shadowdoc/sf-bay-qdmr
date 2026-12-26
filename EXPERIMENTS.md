@@ -138,25 +138,29 @@ Squelch is hardware-confirmed.
 +42=00. Against D0, the only key-slot differences are +13 and +42, i.e.
 exactly bug 1. No CPS fix-up needed.
 
-## Status and next steps (as of 2026-10-27)
+## Status and next steps (as of 2026-12-26)
 
-**Radio state:** the D168UV holds the real codeplug (`build/d168uv.yaml`)
+**Radio state (after F3, 2026-10-27):** the D168UV held the real codeplug (`build/d168uv.yaml`)
 with correct keys, written by the patched dmrconf (F3). Until the fix is
 released upstream, a plain `just flash 168` with Homebrew's dmrconf will
 reintroduce bug 1 (PF2 long → Off); use
 `~/dev/qdmr-upstream/build/cli/dmrconf` instead.
 
+**Upstream:** both fixes were submitted 2026-10-28 and are still open with
+no review as of 2026-12-26:
+- [#1034](https://github.com/hmatuschek/qdmr/pull/1034): bugs 1 and 2
+  (long/very-long keys), fixes #1018. Evidence is posted on the issue.
+- [#1035](https://github.com/hmatuschek/qdmr/pull/1035): bug 3 (short keys).
+
+Both add a test method to `test/d168uv_test.{hh,cc}`, so whichever is merged
+second needs a trivial rebase.
+
 **To do:**
-- Post the evidence on qdmr#1018 (bugs 1 and 2: slot table, E1–E6 + L1
-  bytes, suggested fix: use `progFuncKeyBVeryLong`, and encode/decode
-  long + very-long via `D168UVCodeplug::KeyFunction`). Bug 3 (short keys
-  using the D878 table) is not part of #1018 — file it separately.
-- Not yet checked: whether the D878 and D168 short-key tables disagree
-  anywhere besides Squelch (would need one CPS write per function, or a
-  read of `D878UVCodeplug::KeyFunction::encode`).
-- `dmrconf verify --radio=d168uv` on the L1 file gave 368 warnings, none
-  key-related: 268× channel `power: Max` not encodable (Low/High only),
-  98× `groupList must refer to an instances of RXGroupList`, APRS icon
-  `Car` not encodable. Presumably the same on a normal `just build 168`
-  (unconfirmed); the groupList ones likely drop RX group lists on the 168
-  and are worth fixing in base.yaml. Raw output: `warnings.log` (repo root).
+- Once a qdmr release includes both PRs, remove the local dmrconf build.
+
+**Resolved since the experiments:**
+- D878 vs D168 short-key tables: compared in the source, see F1/F2 above.
+  Only Squelch is confirmed on hardware.
+- `dmrconf verify` warnings on the L1 file: `power: Max` is now rewritten to
+  `High` in the D168UV build, and the `groupList` warnings are harmless
+  (see Known issues in `CLAUDE.md`).

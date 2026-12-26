@@ -204,7 +204,7 @@ default into zone2 ("San Francisco"): VFO A → `ch13` (Sutro VHF), VFO B →
   `groupList` as non-nullable (`RadioLimitObjRef(RXGroupList::staticMetaObject,
   false)`), while `d878uv2_limits.cc` allows null (`true`); the D168UV
   inherits the shared AnyTone channel encoder, which writes a null list as
-  `0xff` ("None"), and real 168 readbacks (`2026-08-10-d168.yaml`,
+  `0xff` ("None"), and real 168 readbacks (`backups/2026-08-10-d168.yaml`,
   `build/d168uv-readback.yaml`) show all DMR channels with no group list,
   so the radio accepts it. Don't "fix" it by assigning `grp1` — it holds
   only the `cont1` placeholder (TG 1) and would add TG 1 to every
@@ -228,10 +228,10 @@ default into zone2 ("San Francisco"): VFO A → `ch13` (Sutro VHF), VFO B →
   check by pressing a key. Don't set `1` just to quiet the dyff: it turns
   key beeps on. Currently `off` in `base.yaml`; the 168 overlay sets `1`
   (beeps on).
-- `settings.gpsSettings.timeZone` is `UTC-07:00` (Pacific Daylight, correct
-  as of mid-2026). AnyTone radios don't auto-adjust for DST, so this needs
-  a manual flip to `UTC-08:00` around the fall/spring clock change to stay
-  accurate.
+- `settings.gpsSettings.timeZone` is `UTC-08:00` (Pacific Standard, set
+  2026-12-26). AnyTone radios don't auto-adjust for DST, so this needs a
+  manual flip to `UTC-07:00` when DST starts (2027-03-14) and back to
+  `UTC-08:00` when it ends (2027-11-07), followed by a reflash.
 
 ## Reference
 

@@ -202,7 +202,7 @@ settings:
       talkerAliasSource: Off
       encryption: DMR
     gpsSettings:
-      timeZone: UTC-07:00
+      timeZone: UTC-08:00
       reportPosition: false
       updatePeriod: 5 s
     roamingSettings:
