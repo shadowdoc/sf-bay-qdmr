@@ -66,7 +66,7 @@ flash radio device=default_device:
     full=$(just _resolve {{radio}})
     just build "${full}"
     dev=(); [ -n "{{device}}" ] && dev=(-D "{{device}}")
-    "{{dmrconf}}" write "${dev[@]}" "build/${full}.yaml"
+    "{{dmrconf}}" write ${dev[@]+"${dev[@]}"} "build/${full}.yaml"
 
 # Read the codeplug back from the radio for round-trip comparison.
 # `--yaml` is passed explicitly regardless of the (now-correct) `.yaml`
@@ -79,7 +79,7 @@ readback radio device=default_device:
     full=$(just _resolve {{radio}})
     mkdir -p build
     dev=(); [ -n "{{device}}" ] && dev=(-D "{{device}}")
-    "{{dmrconf}}" read --yaml "${dev[@]}" "build/${full}-readback.yaml"
+    "{{dmrconf}}" read --yaml ${dev[@]+"${dev[@]}"} "build/${full}-readback.yaml"
 
 # Flash, wait for the radio to apply the codeplug and reboot, read it back,
 # and semantically diff against what was written (requires dyff). The
@@ -103,7 +103,7 @@ detect device=default_device:
     #!/usr/bin/env bash
     set -euo pipefail
     dev=(); [ -n "{{device}}" ] && dev=(-D "{{device}}")
-    "{{dmrconf}}" detect "${dev[@]}"
+    "{{dmrconf}}" detect ${dev[@]+"${dev[@]}"}
 
 # Remove all generated codeplugs
 clean:
