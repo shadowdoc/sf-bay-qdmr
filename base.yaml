@@ -10878,6 +10878,478 @@ channels:
         squelchMode: Carrier
         scramblerFrequency: 0 Hz
       power: Max
+  - fm:
+      id: ch359
+      name: Edom Hill RATS
+      scanListRef: scan15
+      rxFrequency: 146.94 MHz
+      txFrequency: 146.34 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: !default ""
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone:
+        ctcss: 107.2 Hz
+      bandwidth: Wide
+      extended:
+        talkaround: false
+        reverseBurst: false
+      anytone:
+        frequencyCorrection: 0
+        handsFree: false
+        aprsPTT: Off
+        rxCustomCTCSS: false
+        txCustomCTCSS: false
+        customCTCSS: 251.1
+        squelchMode: Carrier
+        scramblerFrequency: 0 Hz
+      power: Max
+  - fm:
+      id: ch360
+      name: San Jacinto Peak
+      scanListRef: scan15
+      rxFrequency: 146.76 MHz
+      txFrequency: 146.16 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: !default ""
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone:
+        ctcss: 107.2 Hz
+      bandwidth: Wide
+      extended:
+        talkaround: false
+        reverseBurst: false
+      anytone:
+        frequencyCorrection: 0
+        handsFree: false
+        aprsPTT: Off
+        rxCustomCTCSS: false
+        txCustomCTCSS: false
+        customCTCSS: 251.1
+        squelchMode: Carrier
+        scramblerFrequency: 0 Hz
+      power: Max
+  - fm:
+      id: ch361
+      name: Tram 1 RACES
+      scanListRef: scan15
+      rxFrequency: 145.48 MHz
+      txFrequency: 144.88 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: !default ""
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone:
+        ctcss: 107.2 Hz
+      bandwidth: Wide
+      extended:
+        talkaround: false
+        reverseBurst: false
+      anytone:
+        frequencyCorrection: 0
+        handsFree: false
+        aprsPTT: Off
+        rxCustomCTCSS: false
+        txCustomCTCSS: false
+        customCTCSS: 251.1
+        squelchMode: Carrier
+        scramblerFrequency: 0 Hz
+      power: Max
+  - fm:
+      id: ch362
+      name: Tram 2 RACES
+      scanListRef: scan15
+      rxFrequency: 145.2 MHz
+      txFrequency: 144.6 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: !default ""
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone:
+        ctcss: 131.8 Hz
+      bandwidth: Wide
+      extended:
+        talkaround: false
+        reverseBurst: false
+      anytone:
+        frequencyCorrection: 0
+        handsFree: false
+        aprsPTT: Off
+        rxCustomCTCSS: false
+        txCustomCTCSS: false
+        customCTCSS: 251.1
+        squelchMode: Carrier
+        scramblerFrequency: 0 Hz
+      power: Max
+  - fm:
+      id: ch363
+      name: Edom Hill WB6RLC
+      scanListRef: scan15
+      rxFrequency: 445.64 MHz
+      txFrequency: 440.64 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: !default ""
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone:
+        ctcss: 107.2 Hz
+      bandwidth: Wide
+      extended:
+        talkaround: false
+        reverseBurst: false
+      anytone:
+        frequencyCorrection: 0
+        handsFree: false
+        aprsPTT: Off
+        rxCustomCTCSS: false
+        txCustomCTCSS: false
+        customCTCSS: 251.1
+        squelchMode: Carrier
+        scramblerFrequency: 0 Hz
+      power: Max
+  - fm:
+      id: ch364
+      name: Santa Rosa N6MRN
+      scanListRef: scan15
+      rxFrequency: 145.34 MHz
+      txFrequency: 144.74 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: !default ""
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone:
+        ctcss: 107.2 Hz
+      bandwidth: Wide
+      extended:
+        talkaround: false
+        reverseBurst: false
+      anytone:
+        frequencyCorrection: 0
+        handsFree: false
+        aprsPTT: Off
+        rxCustomCTCSS: false
+        txCustomCTCSS: false
+        customCTCSS: 251.1
+        squelchMode: Carrier
+        scramblerFrequency: 0 Hz
+      power: Max
+  - fm:
+      id: ch365
+      name: Pine Cove KD6OI
+      scanListRef: scan15
+      rxFrequency: 146.895 MHz
+      txFrequency: 146.295 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: !default ""
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone:
+        ctcss: 118.8 Hz
+      bandwidth: Wide
+      extended:
+        talkaround: false
+        reverseBurst: false
+      anytone:
+        frequencyCorrection: 0
+        handsFree: false
+        aprsPTT: Off
+        rxCustomCTCSS: false
+        txCustomCTCSS: false
+        customCTCSS: 251.1
+        squelchMode: Carrier
+        scramblerFrequency: 0 Hz
+      power: Max
+  - fm:
+      id: ch366
+      name: Keller Pk KE6TZG
+      scanListRef: scan15
+      rxFrequency: 146.385 MHz
+      txFrequency: 146.985 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: !default ""
+      squelch: !default ""
+      admit: Always
+      rxTone: ~
+      txTone:
+        ctcss: 146.2 Hz
+      bandwidth: Wide
+      extended:
+        talkaround: false
+        reverseBurst: false
+      anytone:
+        frequencyCorrection: 0
+        handsFree: false
+        aprsPTT: Off
+        rxCustomCTCSS: false
+        txCustomCTCSS: false
+        customCTCSS: 251.1
+        squelchMode: Carrier
+        scramblerFrequency: 0 Hz
+      power: Max
+  - dmr:
+      id: ch367
+      name: Edom W6THC PAPA
+      scanListRef: scan15
+      rxFrequency: 446.58 MHz
+      txFrequency: 441.58 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: !default ""
+      admit: ColorCode
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      contact: cont116
+      roaming: !default ""
+      extended:
+        talkaround: false
+        privateCallConfirm: false
+        sms: true
+        smsConfirm: false
+        dataConfirm: true
+        dcdm: false
+        loneWorker: false
+      anytone:
+        frequencyCorrection: 0
+        handsFree: false
+        aprsPTT: Off
+        adaptiveTDMA: false
+        throughMode: false
+        crc: true
+      power: Max
+  - dmr:
+      id: ch368
+      name: Edom W6THC SoCal
+      scanListRef: scan15
+      rxFrequency: 446.58 MHz
+      txFrequency: 441.58 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: !default ""
+      admit: ColorCode
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      contact: cont22
+      roaming: !default ""
+      extended:
+        talkaround: false
+        privateCallConfirm: false
+        sms: true
+        smsConfirm: false
+        dataConfirm: true
+        dcdm: false
+        loneWorker: false
+      anytone:
+        frequencyCorrection: 0
+        handsFree: false
+        aprsPTT: Off
+        adaptiveTDMA: false
+        throughMode: false
+        crc: true
+      power: Max
+  - dmr:
+      id: ch369
+      name: Edom W6THC Local
+      scanListRef: scan15
+      rxFrequency: 446.58 MHz
+      txFrequency: 441.58 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: !default ""
+      admit: ColorCode
+      colorCode: 1
+      timeSlot: TS2
+      radioId: !default ""
+      contact: cont2
+      roaming: !default ""
+      extended:
+        talkaround: false
+        privateCallConfirm: false
+        sms: true
+        smsConfirm: false
+        dataConfirm: true
+        dcdm: false
+        loneWorker: false
+      anytone:
+        frequencyCorrection: 0
+        handsFree: false
+        aprsPTT: Off
+        adaptiveTDMA: false
+        throughMode: false
+        crc: true
+      power: Max
+  - dmr:
+      id: ch370
+      name: Edom W6THC Calif
+      scanListRef: scan15
+      rxFrequency: 446.58 MHz
+      txFrequency: 441.58 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: !default ""
+      admit: ColorCode
+      colorCode: 1
+      timeSlot: TS1
+      radioId: !default ""
+      contact: cont43
+      roaming: !default ""
+      extended:
+        talkaround: false
+        privateCallConfirm: false
+        sms: true
+        smsConfirm: false
+        dataConfirm: true
+        dcdm: false
+        loneWorker: false
+      anytone:
+        frequencyCorrection: 0
+        handsFree: false
+        aprsPTT: Off
+        adaptiveTDMA: false
+        throughMode: false
+        crc: true
+      power: Max
+  - dmr:
+      id: ch371
+      name: PSpr W6DRA SoCal
+      scanListRef: scan15
+      rxFrequency: 430.3875 MHz
+      txFrequency: 439.3875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: !default ""
+      admit: ColorCode
+      colorCode: 5
+      timeSlot: TS1
+      radioId: !default ""
+      contact: cont22
+      roaming: !default ""
+      extended:
+        talkaround: false
+        privateCallConfirm: false
+        sms: true
+        smsConfirm: false
+        dataConfirm: true
+        dcdm: false
+        loneWorker: false
+      anytone:
+        frequencyCorrection: 0
+        handsFree: false
+        aprsPTT: Off
+        adaptiveTDMA: false
+        throughMode: false
+        crc: true
+      power: Max
+  - dmr:
+      id: ch372
+      name: PSpr W6DRA Calif
+      scanListRef: scan15
+      rxFrequency: 430.3875 MHz
+      txFrequency: 439.3875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: !default ""
+      admit: ColorCode
+      colorCode: 5
+      timeSlot: TS1
+      radioId: !default ""
+      contact: cont43
+      roaming: !default ""
+      extended:
+        talkaround: false
+        privateCallConfirm: false
+        sms: true
+        smsConfirm: false
+        dataConfirm: true
+        dcdm: false
+        loneWorker: false
+      anytone:
+        frequencyCorrection: 0
+        handsFree: false
+        aprsPTT: Off
+        adaptiveTDMA: false
+        throughMode: false
+        crc: true
+      power: Max
+  - dmr:
+      id: ch373
+      name: PSpr W6DRA BayNt
+      scanListRef: scan15
+      rxFrequency: 430.3875 MHz
+      txFrequency: 439.3875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: !default ""
+      admit: ColorCode
+      colorCode: 5
+      timeSlot: TS1
+      radioId: !default ""
+      contact: cont9
+      roaming: !default ""
+      extended:
+        talkaround: false
+        privateCallConfirm: false
+        sms: true
+        smsConfirm: false
+        dataConfirm: true
+        dcdm: false
+        loneWorker: false
+      anytone:
+        frequencyCorrection: 0
+        handsFree: false
+        aprsPTT: Off
+        adaptiveTDMA: false
+        throughMode: false
+        crc: true
+      power: Max
+  - dmr:
+      id: ch374
+      name: PSpr W6DRA Local
+      scanListRef: scan15
+      rxFrequency: 430.3875 MHz
+      txFrequency: 439.3875 MHz
+      timeout: !default ""
+      rxOnly: false
+      vox: !default ""
+      admit: ColorCode
+      colorCode: 5
+      timeSlot: TS2
+      radioId: !default ""
+      contact: cont2
+      roaming: !default ""
+      extended:
+        talkaround: false
+        privateCallConfirm: false
+        sms: true
+        smsConfirm: false
+        dataConfirm: true
+        dcdm: false
+        loneWorker: false
+      anytone:
+        frequencyCorrection: 0
+        handsFree: false
+        aprsPTT: Off
+        adaptiveTDMA: false
+        throughMode: false
+        crc: true
+      power: Max
 zones:
   - id: zone1
     name: Simplex
@@ -10951,6 +11423,12 @@ zones:
     B: []
     anytone:
       hidden: false
+  - id: zone16
+    name: Palm Springs
+    A: [ch359, ch360, ch361, ch362, ch363, ch364, ch365, ch366, ch367, ch368, ch369, ch370, ch371, ch372, ch373, ch374]
+    B: []
+    anytone:
+      hidden: false
   - id: zone13
     name: GMRS
     A: [ch330, ch331, ch332, ch333, ch334, ch335, ch336, ch337]
@@ -11012,6 +11490,9 @@ scanLists:
   - id: scan14
     name: Hotspot
     channels: [ch339, ch340, ch341, ch342, ch343, ch344, ch345, ch346, ch347, ch348, ch349, ch350, ch351, ch352, ch353, ch354, ch355]
+  - id: scan15
+    name: Palm Springs
+    channels: [ch359, ch360, ch361, ch362, ch363, ch364, ch365, ch366, ch367, ch368, ch369, ch370, ch371, ch372, ch373, ch374]
 positioning:
   - aprs:
       id: aprs1

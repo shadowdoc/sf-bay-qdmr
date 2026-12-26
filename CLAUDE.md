@@ -198,7 +198,7 @@ default into zone2 ("San Francisco"): VFO A → `ch13` (Sutro VHF), VFO B →
   the codeplug at all. Always `readback` + `dyff` against
   `build/<radio>.yaml` after manual front-panel edits, before the next
   `flash` silently overwrites (or fails to overwrite) the drift.
-- The D168UV build emits 98 `Property 'groupList' must refer to an
+- The D168UV build emits 106 `Property 'groupList' must refer to an
   instances of RXGroupList` warnings — one per DMR channel, since none has
   an RX group list. **Harmless:** qdmr's `d168uv_limits.cc` declares
   `groupList` as non-nullable (`RadioLimitObjRef(RXGroupList::staticMetaObject,
